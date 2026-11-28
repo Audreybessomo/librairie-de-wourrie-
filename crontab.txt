@@ -7,4 +7,4 @@
 # pour lire le dossier Documents.
 #
 # minute heure jour mois jour_semaine  commande
-30 6 * * * cd "$HOME/Documents/master1 keyce/scrapping des données /tp" && .venv/bin/python observatoire.py >> donnees/cron.log 2>&1
+30 6 * * * cd "$HOME/Documents/master1 keyce/scrapping des données /observatoire-wouri" && .venv/bin/python observatoire.py >> donnees/cron.log 2>&1
