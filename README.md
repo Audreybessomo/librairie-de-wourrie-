@@ -1,6 +1,6 @@
 # Observatoire du SI de la Librairie Wouri
 
-TP individuel du cours « Scraping de données », Master 1, KEYCE 2026-2027.
+
 
 L'observatoire est lancé chaque matin. Il collecte, uniquement par HTTP :
 

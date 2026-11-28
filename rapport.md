@@ -1,6 +1,6 @@
 # Rapport : observatoire du SI de la Librairie Wouri
 
-TP individuel, Scraping de données, Master 1, KEYCE 2026-2027. Spécialité : **cybersécurité** (volet cyber
+Spécialité : **cybersécurité** (volet cyber
 approfondi ; volets IA et ASI en version de base).
 
 > Résultats obtenus le **28/11/2026** avec ma fiche personnelle, créée selon la consigne de l'enseignant
