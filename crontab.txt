@@ -1,0 +1,10 @@
+# Observatoire Wouri : exécution complète chaque matin à 6 h 30.
+# Le site Wouri doit tourner (python serveur.py) au moment de l'exécution.
+#
+# Installation : crontab -e, puis coller la ligne ci-dessous.
+# (« crontab crontab.txt » remplacerait toutes les tâches existantes : vérifier d'abord avec crontab -l.)
+# Sur macOS, cron doit avoir l'accès complet au disque (Réglages > Confidentialité et sécurité)
+# pour lire le dossier Documents.
+#
+# minute heure jour mois jour_semaine  commande
+30 6 * * * cd "$HOME/Documents/master1 keyce/scrapping des données /tp" && .venv/bin/python observatoire.py >> donnees/cron.log 2>&1
