@@ -1,0 +1,21 @@
+# Secrets : ne jamais les mettre dans Git
+.env
+fiche.env
+
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Session Playwright (contient un cookie de connexion)
+etat_session.json
+
+# Caches des sources publiques (retéléchargés si besoin) et fichiers temporaires
+donnees/certfr/
+donnees/references/certfr_avis.json
+donnees/derniere_analyse_cyber.txt
+donnees/cron.log
+.pytest_cache/
+
+# Fichiers système macOS
+.DS_Store
