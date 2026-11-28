@@ -1,0 +1,220 @@
+2026-11-27 21:58:41,480 INFO page 1 du catalogue lue (http://127.0.0.1:8000/catalogue/page-1.html), 20 livres en tout
+2026-11-27 21:58:43,417 WARNING livre rejeté /livre/le-chant-de-limbe-2.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:58:44,425 WARNING livre rejeté /livre/les-pluies-de-maroua-3.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:58:45,432 WARNING livre rejeté /livre/le-pont-de-bonanjo-4.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:58:46,435 WARNING livre rejeté /livre/le-secret-du-littoral-5.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:58:47,439 WARNING livre rejeté /livre/les-enfants-de-la-sanaga-6.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:58:48,443 WARNING livre rejeté /livre/la-maison-de-maroua-7.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:58:49,451 WARNING livre rejeté /livre/les-enfants-des-collines-8.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:58:50,453 WARNING livre rejeté /livre/les-voix-d-ebolowa-9.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:58:51,460 WARNING livre rejeté /livre/le-pont-de-l-adamaoua-10.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:58:52,464 WARNING livre rejeté /livre/la-maison-de-limbe-11.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:58:53,471 WARNING livre rejeté /livre/la-maison-de-mokolo-12.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:58:54,478 WARNING livre rejeté /livre/les-lumieres-de-l-adamaoua-13.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:58:55,487 WARNING livre rejeté /livre/la-nuit-de-limbe-14.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:58:56,495 WARNING livre rejeté /livre/la-memoire-des-collines-15.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:58:57,503 WARNING livre rejeté /livre/la-promesse-du-littoral-16.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:58:58,512 WARNING livre rejeté /livre/la-nuit-d-akwa-17.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:58:59,520 WARNING livre rejeté /livre/le-fleuve-de-kribi-18.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:59:00,529 WARNING livre rejeté /livre/le-chant-de-bonanjo-19.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:59:01,534 WARNING livre rejeté /livre/le-silence-de-bonaberi-20.html : isbn : Value error, clé de contrôle de l'ISBN incorrecte
+2026-11-27 21:59:01,545 INFO 1 livres valides, 19 rejets, 22 requêtes, 0 réponses 429
+2026-11-27 21:59:39,086 INFO page 1 du catalogue lue (http://127.0.0.1:8000/catalogue/page-1.html), 20 livres en tout
+2026-11-27 22:09:53,385 INFO 20 livres valides, 0 rejets, 22 requêtes, 0 réponses 429
+2026-11-27 22:52:34,353 INFO page 1 du catalogue lue (http://127.0.0.1:8000/catalogue/page-1.html), 20 livres en tout
+2026-11-27 22:52:35,298 INFO page 2 du catalogue lue (http://127.0.0.1:8000/catalogue/page-2.html), 40 livres en tout
+2026-11-27 22:52:37,172 INFO page 3 du catalogue lue (http://127.0.0.1:8000/catalogue/page-3.html), 60 livres en tout
+2026-11-27 22:52:38,182 INFO page 4 du catalogue lue (http://127.0.0.1:8000/catalogue/page-4.html), 80 livres en tout
+2026-11-27 22:52:39,188 INFO page 5 du catalogue lue (http://127.0.0.1:8000/catalogue/page-5.html), 100 livres en tout
+2026-11-27 22:52:40,194 INFO page 6 du catalogue lue (http://127.0.0.1:8000/catalogue/page-6.html), 120 livres en tout
+2026-11-27 22:52:41,199 INFO page 7 du catalogue lue (http://127.0.0.1:8000/catalogue/page-7.html), 140 livres en tout
+2026-11-27 22:52:42,203 INFO page 8 du catalogue lue (http://127.0.0.1:8000/catalogue/page-8.html), 160 livres en tout
+2026-11-27 22:54:55,009 INFO page 9 du catalogue lue (http://127.0.0.1:8000/catalogue/page-9.html), 180 livres en tout
+2026-11-27 22:54:56,022 INFO page 10 du catalogue lue (http://127.0.0.1:8000/catalogue/page-10.html), 200 livres en tout
+2026-11-27 22:54:57,028 INFO page 11 du catalogue lue (http://127.0.0.1:8000/catalogue/page-11.html), 220 livres en tout
+2026-11-27 22:54:58,035 INFO page 12 du catalogue lue (http://127.0.0.1:8000/catalogue/page-12.html), 240 livres en tout
+2026-11-27 22:54:59,066 INFO page 13 du catalogue lue (http://127.0.0.1:8000/catalogue/page-13.html), 260 livres en tout
+2026-11-27 22:55:00,053 INFO page 14 du catalogue lue (http://127.0.0.1:8000/catalogue/page-14.html), 280 livres en tout
+2026-11-27 22:55:01,067 INFO page 15 du catalogue lue (http://127.0.0.1:8000/catalogue/page-15.html), 300 livres en tout
+2026-11-27 22:55:02,084 INFO page 16 du catalogue lue (http://127.0.0.1:8000/catalogue/page-16.html), 320 livres en tout
+2026-11-27 22:58:13,917 INFO page 17 du catalogue lue (http://127.0.0.1:8000/catalogue/page-17.html), 340 livres en tout
+2026-11-27 22:58:14,932 INFO page 18 du catalogue lue (http://127.0.0.1:8000/catalogue/page-18.html), 360 livres en tout
+2026-11-27 22:58:15,936 INFO page 19 du catalogue lue (http://127.0.0.1:8000/catalogue/page-19.html), 380 livres en tout
+2026-11-27 22:58:16,946 INFO page 20 du catalogue lue (http://127.0.0.1:8000/catalogue/page-20.html), 400 livres en tout
+2026-11-27 23:00:49,302 INFO 50 fiches sur 400
+2026-11-27 23:08:49,741 INFO 100 fiches sur 400
+2026-11-27 23:09:40,081 INFO 150 fiches sur 400
+2026-11-27 23:10:30,475 INFO 200 fiches sur 400
+2026-11-27 23:11:20,819 INFO 250 fiches sur 400
+2026-11-27 23:12:11,172 INFO 300 fiches sur 400
+2026-11-27 23:13:01,527 INFO 350 fiches sur 400
+2026-11-27 23:13:51,917 INFO 400 fiches sur 400
+2026-11-27 23:13:52,947 INFO 400 livres valides, 0 rejets, 421 requêtes, 0 réponses 429
+2026-11-28 00:09:54,515 INFO [mission3] connectée : catégorie suivie « Jeunesse », 6 factures
+2026-11-28 00:09:55,551 INFO [mission3] facture 2026-6012 : 3 lignes, total affiché 142750 FCFA
+2026-11-28 00:09:56,549 INFO [mission3] facture 2026-7682 : 3 lignes, total affiché 164500 FCFA
+2026-11-28 00:09:57,566 INFO [mission3] facture 2026-1054 : 5 lignes, total affiché 162000 FCFA
+2026-11-28 00:09:58,568 INFO [mission3] facture 2026-3719 : 2 lignes, total affiché 44000 FCFA
+2026-11-28 00:09:59,574 INFO [mission3] facture 2026-6432 : 2 lignes, total affiché 92250 FCFA
+2026-11-28 00:10:00,585 INFO [mission3] facture 2026-8916 : 3 lignes, total affiché 51250 FCFA
+2026-11-28 00:10:01,880 INFO [mission3] inventaire : 6 composants
+2026-11-28 00:10:03,976 INFO [mission3] journal incident-2026-11-03.log : 24152 lignes
+2026-11-28 00:10:04,983 INFO [mission3] journal mes-acces.log : 518 lignes
+2026-11-28 00:10:04,986 INFO [mission3] mission 3 terminée : 14 requêtes, 0 réponses 429
+2026-11-28 00:43:43,439 WARNING [sources] cert.cyber.gouv.fr : connexion interrompue (ConnectionError), nouvel essai dans 5 s
+2026-11-28 00:45:58,494 WARNING [sources] cert.cyber.gouv.fr : connexion interrompue (ConnectionError), nouvel essai dans 5 s
+2026-11-28 01:03:54,202 WARNING [sources] cert.cyber.gouv.fr : connexion interrompue (ReadTimeout), nouvel essai dans 5 s
+2026-11-28 01:09:22,524 WARNING [sources] cert.cyber.gouv.fr : connexion interrompue (ConnectionError), nouvel essai dans 5 s
+2026-11-28 01:26:26,530 WARNING [sources] cert.cyber.gouv.fr : connexion interrompue (ConnectionError), nouvel essai dans 5 s
+2026-11-28 02:00:48,392 WARNING [sources] cert.cyber.gouv.fr : connexion interrompue (ConnectionError), nouvel essai dans 5 s
+2026-11-28 02:01:09,414 INFO [cyber] CERT-FR : 99 avis citent un produit de l'inventaire depuis 2023-01-01
+2026-11-28 02:01:28,906 INFO [cyber] NVD : nginx 1.24.0 (srv-web-01, Internet) : 2 CVE
+2026-11-28 02:01:36,656 INFO [cyber] NVD : python 3.9.21 (srv-fichiers, interne) : 17 CVE
+2026-11-28 02:01:43,161 INFO [cyber] NVD : php 8.1.33 (srv-web-01, Internet) : 5 CVE
+2026-11-28 02:01:50,291 INFO [cyber] NVD : openssl 3.0.17 (srv-web-01, Internet) : 39 CVE
+2026-11-28 02:01:56,616 INFO [cyber] NVD : redis 8.2.1 (srv-web-01, Internet) : 8 CVE
+2026-11-28 02:02:03,131 INFO [cyber] NVD : wordpress 6.2.6 (srv-blog, Internet) : 2 CVE
+2026-11-28 02:37:35,972 INFO [cyber] CERT-FR : 99 avis citent un produit de l'inventaire depuis 2023-01-01
+2026-11-28 02:37:49,821 INFO [cyber] NVD : nginx 1.24.0 (srv-web-01, Internet) : 2 CVE
+2026-11-28 02:37:56,261 INFO [cyber] NVD : python 3.9.21 : CVE écartées (produit seulement plateforme) : CVE-2020-29396, CVE-2021-32052
+2026-11-28 02:37:56,262 INFO [cyber] NVD : python 3.9.21 (srv-fichiers, interne) : 15 CVE
+2026-11-28 02:38:02,630 INFO [cyber] NVD : php 8.1.33 (srv-web-01, Internet) : 5 CVE
+2026-11-28 02:38:09,077 INFO [cyber] NVD : openssl 3.0.17 : CVE écartées (produit seulement plateforme) : CVE-2019-0190
+2026-11-28 02:38:09,078 INFO [cyber] NVD : openssl 3.0.17 (srv-web-01, Internet) : 38 CVE
+2026-11-28 02:38:15,527 INFO [cyber] NVD : redis 8.2.1 (srv-web-01, Internet) : 8 CVE
+2026-11-28 02:38:21,825 INFO [cyber] NVD : wordpress 6.2.6 (srv-blog, Internet) : 2 CVE
+2026-11-28 02:46:47,750 INFO [asi] nginx 1.24.0 : branche 1.24, en fin de vie depuis 2024-04-23
+2026-11-28 02:46:49,163 INFO [asi] python 3.9.21 : branche 3.9, en fin de vie depuis 2025-10-31
+2026-11-28 02:46:50,465 INFO [asi] php 8.1.33 : branche 8.1, en fin de vie depuis 2025-12-31
+2026-11-28 02:46:51,801 INFO [asi] openssl 3.0.17 : branche 3.0, en fin de vie depuis 2026-09-07
+2026-11-28 02:46:53,091 INFO [asi] redis 8.2.1 : branche 8.2, maintenue
+2026-11-28 02:46:54,398 INFO [asi] wordpress 6.2.6 : branche 6.2, maintenue
+2026-11-28 02:46:54,579 INFO [ia] CERT-FR : 10 avis validés, 0 rejetés
+2026-11-28 03:08:36,197 INFO [rapport] rapport écrit : /Users/audreybessomo/Documents/master1 keyce/scrapping des données /tp/rapports/rapport_2026-11-28.md
+2026-11-28 03:08:58,458 INFO [observatoire] base et données collectées supprimées
+2026-11-28 03:08:58,458 INFO [observatoire] ===== étape : catalogue =====
+2026-11-28 03:08:59,550 INFO [mission2] page 1 du catalogue lue (http://127.0.0.1:8000/catalogue/page-1.html), 20 livres en tout
+2026-11-28 03:09:00,508 INFO [mission2] page 2 du catalogue lue (http://127.0.0.1:8000/catalogue/page-2.html), 40 livres en tout
+2026-11-28 03:09:01,518 INFO [mission2] page 3 du catalogue lue (http://127.0.0.1:8000/catalogue/page-3.html), 60 livres en tout
+2026-11-28 03:09:02,523 INFO [mission2] page 4 du catalogue lue (http://127.0.0.1:8000/catalogue/page-4.html), 80 livres en tout
+2026-11-28 03:09:03,532 INFO [mission2] page 5 du catalogue lue (http://127.0.0.1:8000/catalogue/page-5.html), 100 livres en tout
+2026-11-28 03:09:04,539 INFO [mission2] page 6 du catalogue lue (http://127.0.0.1:8000/catalogue/page-6.html), 120 livres en tout
+2026-11-28 03:09:05,544 INFO [mission2] page 7 du catalogue lue (http://127.0.0.1:8000/catalogue/page-7.html), 140 livres en tout
+2026-11-28 03:09:06,555 INFO [mission2] page 8 du catalogue lue (http://127.0.0.1:8000/catalogue/page-8.html), 160 livres en tout
+2026-11-28 03:09:07,562 INFO [mission2] page 9 du catalogue lue (http://127.0.0.1:8000/catalogue/page-9.html), 180 livres en tout
+2026-11-28 03:24:39,339 INFO [mission2] page 10 du catalogue lue (http://127.0.0.1:8000/catalogue/page-10.html), 200 livres en tout
+2026-11-28 03:24:40,215 INFO [mission2] page 11 du catalogue lue (http://127.0.0.1:8000/catalogue/page-11.html), 220 livres en tout
+2026-11-28 03:24:41,230 INFO [mission2] page 12 du catalogue lue (http://127.0.0.1:8000/catalogue/page-12.html), 240 livres en tout
+2026-11-28 03:24:42,237 INFO [mission2] page 13 du catalogue lue (http://127.0.0.1:8000/catalogue/page-13.html), 260 livres en tout
+2026-11-28 03:24:43,243 INFO [mission2] page 14 du catalogue lue (http://127.0.0.1:8000/catalogue/page-14.html), 280 livres en tout
+2026-11-28 03:24:44,254 INFO [mission2] page 15 du catalogue lue (http://127.0.0.1:8000/catalogue/page-15.html), 300 livres en tout
+2026-11-28 03:24:45,255 INFO [mission2] page 16 du catalogue lue (http://127.0.0.1:8000/catalogue/page-16.html), 320 livres en tout
+2026-11-28 03:24:46,259 INFO [mission2] page 17 du catalogue lue (http://127.0.0.1:8000/catalogue/page-17.html), 340 livres en tout
+2026-11-28 03:24:47,270 INFO [mission2] page 18 du catalogue lue (http://127.0.0.1:8000/catalogue/page-18.html), 360 livres en tout
+2026-11-28 03:24:48,276 INFO [mission2] page 19 du catalogue lue (http://127.0.0.1:8000/catalogue/page-19.html), 380 livres en tout
+2026-11-28 03:24:49,290 INFO [mission2] page 20 du catalogue lue (http://127.0.0.1:8000/catalogue/page-20.html), 400 livres en tout
+2026-11-28 03:42:33,768 INFO [mission2] 50 fiches sur 400
+2026-11-28 04:15:32,985 INFO [mission2] 100 fiches sur 400
+2026-11-28 04:16:23,550 INFO [mission2] 150 fiches sur 400
+2026-11-28 04:25:35,492 INFO [mission2] 200 fiches sur 400
+2026-11-28 04:28:56,548 INFO [mission2] 250 fiches sur 400
+2026-11-28 04:36:06,426 INFO [mission2] 300 fiches sur 400
+2026-11-28 04:38:05,148 INFO [mission2] 350 fiches sur 400
+2026-11-28 04:38:55,528 INFO [mission2] 400 fiches sur 400
+2026-11-28 04:38:56,568 INFO [mission2] 400 livres valides, 0 rejets, 421 requêtes, 0 réponses 429
+2026-11-28 04:38:56,568 INFO [observatoire] ===== étape : espace client et inventaire =====
+2026-11-28 04:38:59,461 INFO [mission3] connectée : catégorie suivie « Jeunesse », 6 factures
+2026-11-28 04:39:00,497 INFO [mission3] facture 2026-6012 : 3 lignes, total affiché 142750 FCFA
+2026-11-28 04:39:01,507 INFO [mission3] facture 2026-7682 : 3 lignes, total affiché 164500 FCFA
+2026-11-28 04:39:02,522 INFO [mission3] facture 2026-1054 : 5 lignes, total affiché 162000 FCFA
+2026-11-28 04:39:03,525 INFO [mission3] facture 2026-3719 : 2 lignes, total affiché 44000 FCFA
+2026-11-28 04:39:04,541 INFO [mission3] facture 2026-6432 : 2 lignes, total affiché 92250 FCFA
+2026-11-28 04:39:05,555 INFO [mission3] facture 2026-8916 : 3 lignes, total affiché 51250 FCFA
+2026-11-28 04:39:06,849 INFO [mission3] inventaire : 6 composants
+2026-11-28 04:39:08,965 INFO [mission3] journal incident-2026-11-03.log : 24152 lignes
+2026-11-28 04:39:09,974 INFO [mission3] journal mes-acces.log : 953 lignes
+2026-11-28 04:39:09,977 INFO [mission3] mission 3 terminée : 14 requêtes, 0 réponses 429
+2026-11-28 04:39:09,977 INFO [observatoire] ===== étape : vulnérabilités =====
+2026-11-28 04:40:02,546 INFO [cyber] CERT-FR : 99 avis citent un produit de l'inventaire depuis 2023-01-01
+2026-11-28 04:40:18,902 INFO [cyber] NVD : nginx 1.24.0 (srv-web-01, Internet) : 2 CVE
+2026-11-28 04:40:25,356 INFO [cyber] NVD : python 3.9.21 : CVE écartées (produit seulement plateforme) : CVE-2020-29396, CVE-2021-32052
+2026-11-28 04:40:25,357 INFO [cyber] NVD : python 3.9.21 (srv-fichiers, interne) : 15 CVE
+2026-11-28 04:40:31,760 INFO [cyber] NVD : php 8.1.33 (srv-web-01, Internet) : 5 CVE
+2026-11-28 04:40:38,258 INFO [cyber] NVD : openssl 3.0.17 : CVE écartées (produit seulement plateforme) : CVE-2019-0190
+2026-11-28 04:40:38,259 INFO [cyber] NVD : openssl 3.0.17 (srv-web-01, Internet) : 38 CVE
+2026-11-28 04:40:44,644 INFO [cyber] NVD : redis 8.2.1 (srv-web-01, Internet) : 8 CVE
+2026-11-28 04:40:51,417 INFO [cyber] NVD : wordpress 6.2.6 (srv-blog, Internet) : 2 CVE
+2026-11-28 04:40:51,425 INFO [observatoire] ===== étape : fins de support =====
+2026-11-28 04:40:54,430 INFO [asi] nginx 1.24.0 : branche 1.24, en fin de vie depuis 2024-04-23
+2026-11-28 04:40:55,616 INFO [asi] python 3.9.21 : branche 3.9, en fin de vie depuis 2025-10-31
+2026-11-28 04:40:57,454 INFO [asi] php 8.1.33 : branche 8.1, en fin de vie depuis 2025-12-31
+2026-11-28 04:40:58,629 INFO [asi] openssl 3.0.17 : branche 3.0, en fin de vie depuis 2026-09-07
+2026-11-28 04:41:00,462 INFO [asi] redis 8.2.1 : branche 8.2, maintenue
+2026-11-28 04:41:01,637 INFO [asi] wordpress 6.2.6 : branche 6.2, maintenue
+2026-11-28 04:41:01,641 INFO [observatoire] ===== étape : avis du CERT-FR =====
+2026-11-28 04:41:01,665 INFO [ia] CERT-FR : 10 avis validés, 0 rejetés
+2026-11-28 04:41:01,839 INFO [rapport] rapport écrit : /Users/audreybessomo/Documents/master1 keyce/scrapping des données /tp/rapports/rapport_2026-11-28.md
+2026-11-28 06:57:28,514 INFO [observatoire] base et données collectées supprimées
+2026-11-28 06:57:28,514 INFO [observatoire] ===== étape : catalogue =====
+2026-11-28 06:57:29,593 INFO [mission2] page 1 du catalogue lue (http://127.0.0.1:8000/catalogue/page-1.html), 20 livres en tout
+2026-11-28 06:57:30,545 INFO [mission2] page 2 du catalogue lue (http://127.0.0.1:8000/catalogue/page-2.html), 40 livres en tout
+2026-11-28 06:57:31,548 INFO [mission2] page 3 du catalogue lue (http://127.0.0.1:8000/catalogue/page-3.html), 60 livres en tout
+2026-11-28 06:57:32,564 INFO [mission2] page 4 du catalogue lue (http://127.0.0.1:8000/catalogue/page-4.html), 80 livres en tout
+2026-11-28 06:57:33,561 INFO [mission2] page 5 du catalogue lue (http://127.0.0.1:8000/catalogue/page-5.html), 100 livres en tout
+2026-11-28 06:57:34,577 INFO [mission2] page 6 du catalogue lue (http://127.0.0.1:8000/catalogue/page-6.html), 120 livres en tout
+2026-11-28 06:57:35,588 INFO [mission2] page 7 du catalogue lue (http://127.0.0.1:8000/catalogue/page-7.html), 140 livres en tout
+2026-11-28 06:57:36,595 INFO [mission2] page 8 du catalogue lue (http://127.0.0.1:8000/catalogue/page-8.html), 160 livres en tout
+2026-11-28 06:57:37,604 INFO [mission2] page 9 du catalogue lue (http://127.0.0.1:8000/catalogue/page-9.html), 180 livres en tout
+2026-11-28 06:57:38,607 INFO [mission2] page 10 du catalogue lue (http://127.0.0.1:8000/catalogue/page-10.html), 200 livres en tout
+2026-11-28 06:57:39,615 INFO [mission2] page 11 du catalogue lue (http://127.0.0.1:8000/catalogue/page-11.html), 220 livres en tout
+2026-11-28 06:57:40,624 INFO [mission2] page 12 du catalogue lue (http://127.0.0.1:8000/catalogue/page-12.html), 240 livres en tout
+2026-11-28 06:57:41,632 INFO [mission2] page 13 du catalogue lue (http://127.0.0.1:8000/catalogue/page-13.html), 260 livres en tout
+2026-11-28 06:57:42,642 INFO [mission2] page 14 du catalogue lue (http://127.0.0.1:8000/catalogue/page-14.html), 280 livres en tout
+2026-11-28 06:57:43,650 INFO [mission2] page 15 du catalogue lue (http://127.0.0.1:8000/catalogue/page-15.html), 300 livres en tout
+2026-11-28 06:57:44,656 INFO [mission2] page 16 du catalogue lue (http://127.0.0.1:8000/catalogue/page-16.html), 320 livres en tout
+2026-11-28 06:57:45,665 INFO [mission2] page 17 du catalogue lue (http://127.0.0.1:8000/catalogue/page-17.html), 340 livres en tout
+2026-11-28 06:57:46,673 INFO [mission2] page 18 du catalogue lue (http://127.0.0.1:8000/catalogue/page-18.html), 360 livres en tout
+2026-11-28 06:57:47,681 INFO [mission2] page 19 du catalogue lue (http://127.0.0.1:8000/catalogue/page-19.html), 380 livres en tout
+2026-11-28 06:57:48,688 INFO [mission2] page 20 du catalogue lue (http://127.0.0.1:8000/catalogue/page-20.html), 400 livres en tout
+2026-11-28 06:58:38,090 INFO [mission2] 50 fiches sur 400
+2026-11-28 06:59:28,476 INFO [mission2] 100 fiches sur 400
+2026-11-28 07:00:18,874 INFO [mission2] 150 fiches sur 400
+2026-11-28 07:01:09,235 INFO [mission2] 200 fiches sur 400
+2026-11-28 07:01:59,594 INFO [mission2] 250 fiches sur 400
+2026-11-28 07:02:49,978 INFO [mission2] 300 fiches sur 400
+2026-11-28 07:03:40,338 INFO [mission2] 350 fiches sur 400
+2026-11-28 07:04:30,733 INFO [mission2] 400 fiches sur 400
+2026-11-28 07:04:31,764 INFO [mission2] 400 livres valides, 0 rejets, 421 requêtes, 0 réponses 429
+2026-11-28 07:04:31,764 INFO [observatoire] ===== étape : espace client et inventaire =====
+2026-11-28 07:04:34,670 INFO [mission3] connectée : catégorie suivie « Économie », 6 factures
+2026-11-28 07:04:35,775 INFO [mission3] facture 2026-9243 : 3 lignes, total affiché 127000 FCFA
+2026-11-28 07:04:36,791 INFO [mission3] facture 2026-8893 : 4 lignes, total affiché 260500 FCFA
+2026-11-28 07:04:37,810 INFO [mission3] facture 2026-1889 : 5 lignes, total affiché 170000 FCFA
+2026-11-28 07:04:38,815 INFO [mission3] facture 2026-9533 : 2 lignes, total affiché 25750 FCFA
+2026-11-28 07:04:39,831 INFO [mission3] facture 2026-4602 : 3 lignes, total affiché 39750 FCFA
+2026-11-28 07:04:40,836 INFO [mission3] facture 2026-1030 : 2 lignes, total affiché 102250 FCFA
+2026-11-28 07:04:42,135 INFO [mission3] inventaire : 6 composants
+2026-11-28 07:04:44,220 INFO [mission3] journal incident-2026-11-03.log : 19400 lignes
+2026-11-28 07:04:45,228 INFO [mission3] journal mes-acces.log : 21 lignes
+2026-11-28 07:04:45,231 INFO [mission3] mission 3 terminée : 14 requêtes, 0 réponses 429
+2026-11-28 07:04:45,231 INFO [observatoire] ===== étape : vulnérabilités =====
+2026-11-28 07:06:16,729 INFO [cyber] CERT-FR : 102 avis citent un produit de l'inventaire depuis 2023-01-01
+2026-11-28 07:06:47,084 INFO [cyber] NVD : nginx 1.24.0 (srv-web-01, Internet) : 2 CVE
+2026-11-28 07:06:54,313 INFO [cyber] NVD : postgresql 15.13 (srv-db-01, interne) : 38 CVE
+2026-11-28 07:07:01,630 INFO [cyber] NVD : python 3.9.21 : CVE écartées (produit seulement plateforme) : CVE-2020-29396, CVE-2021-32052
+2026-11-28 07:07:01,631 INFO [cyber] NVD : python 3.9.21 (srv-fichiers, interne) : 15 CVE
+2026-11-28 07:07:13,584 INFO [cyber] NVD : php 8.3.25 (srv-web-01, Internet) : 27 CVE
+2026-11-28 07:07:26,222 INFO [cyber] NVD : redis 6.2.19 (srv-web-01, Internet) : 6 CVE
+2026-11-28 07:07:39,940 INFO [cyber] NVD : wordpress 6.8.2 (srv-blog, Internet) : 3 CVE
+2026-11-28 07:07:39,950 INFO [observatoire] ===== étape : fins de support =====
+2026-11-28 07:07:42,168 INFO [asi] nginx 1.24.0 : branche 1.24, en fin de vie depuis 2024-04-23
+2026-11-28 07:07:43,355 INFO [asi] postgresql 15.13 : branche 15, maintenue
+2026-11-28 07:07:44,514 INFO [asi] python 3.9.21 : branche 3.9, en fin de vie depuis 2025-10-31
+2026-11-28 07:07:46,093 INFO [asi] php 8.3.25 : branche 8.3, maintenue
+2026-11-28 07:07:47,291 INFO [asi] redis 6.2.19 : branche 6.2, maintenue
+2026-11-28 07:07:48,485 INFO [asi] wordpress 6.8.2 : branche 6.8, maintenue
+2026-11-28 07:07:48,488 INFO [observatoire] ===== étape : avis du CERT-FR =====
+2026-11-28 07:07:48,526 INFO [ia] CERT-FR : 10 avis validés, 0 rejetés
+2026-11-28 07:07:48,669 INFO [rapport] rapport écrit : /Users/audreybessomo/Documents/master1 keyce/scrapping des données /tp/rapports/rapport_2026-11-28.md
+2026-11-28 07:09:56,553 INFO [rapport] rapport écrit : /Users/audreybessomo/Documents/master1 keyce/scrapping des données /tp/rapports/rapport_2026-11-28.md
+2026-11-28 08:11:26,142 INFO [ia] CERT-FR : 10 avis validés, 0 rejetés
