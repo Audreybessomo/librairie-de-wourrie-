@@ -61,7 +61,7 @@ Le détail est dans `carnet_de_bord.md`. Les principales :
 - **Règle de détection** calibrée sur une seule journée et par minute calendaire : un robot plus lent (moins de
   30 pages par minute) ou qui change d'adresse IP passerait au travers.
 - **Usurpation** vérifiée par les listes officielles d'adresses, pas par DNS inverse.
-- **Notre trace** : le journal de nos accès ne montre que la partie connectée de la collecte (10 requêtes) ; les
+- **Notre trace** : le journal de nos accès ne montre que la partie connectée de la collecte (une dizaine de requêtes par exécution) ; les
   421 requêtes du catalogue n'y figurent pas. La question 3 s'appuie donc sur nos propres compteurs.
 - **NVD** : le résultat dépend de la correspondance produit → CPE (`referentiels.py`), à compléter pour un produit inconnu.
 - **CERT-FR** : la recherche par mot du titre ramène des avis voisins (« MongoDB PHP Driver » pour PHP) ; seule
@@ -123,7 +123,7 @@ comme celle-ci, branchée sur le journal en temps réel (fail2ban).
 Une exécution complète envoie **435 requêtes** au site Wouri : 421 pour le catalogue (robots.txt, 20 pages,
 400 fiches) et 14 pour l'espace client et la DSI (robots.txt, 3 pour la connexion, 6 factures, l'API d'inventaire,
 la page des journaux, 2 journaux). **Aucune réponse 429** n'a été reçue. Les chiffres de chaque exécution sont
-dans la table `executions`. Dans le journal de nos accès, les 10 requêtes connectées de l'observatoire sont
+dans la table `executions`. Dans le journal de nos accès, les 21 requêtes connectées de l'observatoire au 28/11 (deux exécutions : le journal s'accumule) sont
 espacées d'au moins 1 seconde.
 
 ### Question 4 : quels composants sont en fin de vie, et dans quel ordre les mettre à jour ?
@@ -150,7 +150,7 @@ Internet), 46 importantes et 22 à planifier ; **79** sont confirmées par un av
 collecte se voit dans le journal complet du serveur : un intervalle d'exactement 1 seconde, très régulier ; les
 400 fiches parcourues dans l'ordre ; aucune feuille de style ni image chargée par requests ; pas d'en-tête
 `Referer` ; tous les jours à la même heure. Le journal de nos accès, qui ne garde que les requêtes connectées,
-montre 10 requêtes de l'observatoire à 1 seconde d'intervalle, faciles à distinguer de nos 11 visites manuelles
+montre au 28/11 21 requêtes de l'observatoire (deux exécutions) à 1 seconde d'intervalle, faciles à distinguer de nos 14 visites manuelles
 dans un navigateur (autre User-Agent, en-tête `Referer`, page et script chargés dans la même seconde).
 
 **Limiter** : interdire `ObservatoireWouri` dans le robots.txt, que nous respectons ; abaisser la limite de débit
